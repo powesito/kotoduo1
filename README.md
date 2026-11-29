@@ -18,7 +18,7 @@ Implementación de operaciones para registrar, consultar, modificar y eliminar i
 Apoyo en la autenticación y gestión de usuario
 
 
-
+se ejecuto correctamente la aplicacion funcionando por nosotros 
 
 
 React (Vite) + Django REST Framework + MySQL 8 (SQLite en desarrollo). Basado en el Informe 2.
